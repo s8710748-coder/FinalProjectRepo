@@ -43,10 +43,26 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Model\Admin.cs" />
+    <Compile Include="Model\AdminsList.cs" />
     <Compile Include="Model\BaseEntity.cs" />
+    <Compile Include="Model\CitiesList.cs" />
     <Compile Include="Model\City.cs" />
+    <Compile Include="Model\Flag.cs" />
+    <Compile Include="Model\FlagsList.cs" />
+    <Compile Include="Model\Level.cs" />
+    <Compile Include="Model\LevelsList.cs" />
     <Compile Include="Model\Person.cs" />
+    <Compile Include="Model\Rank.cs" />
+    <Compile Include="Model\RanksList.cs" />
+    <Compile Include="Model\Role.cs" />
+    <Compile Include="Model\RolesList.cs" />
     <Compile Include="Model\State.cs" />
+    <Compile Include="Model\StatesList.cs" />
+    <Compile Include="Model\User.cs" />
+    <Compile Include="Model\UserFlag.cs" />
+    <Compile Include="Model\UserFlagsList.cs" />
+    <Compile Include="Model\UsersList.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>

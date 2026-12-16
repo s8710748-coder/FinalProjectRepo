@@ -29,5 +29,29 @@ namespace Model
             get { return capitalCity; }
             set { capitalCity = value; }
         }
+        //----------------------\\
+        private string yearsActive;
+        public string YearsActive 
+        { 
+            get => yearsActive; 
+            set => yearsActive = value; 
+        }
+        //-----------------------\\
+        private string region;         // יבשת / אזור גיאוגרפי
+        public string Region 
+        { 
+            get => region; 
+            set => region = value; 
+        }
+        //------------------------\\
+        private string generalHistory;
+        public string GeneralHistory 
+        { 
+            get => generalHistory; 
+            set => generalHistory = value; 
+        }
+
+        // מאפיין חישובי לתצוגה נוחה
+        public string DisplayTitle => $"{StateName} ({YearsActive})";
     }
 }
