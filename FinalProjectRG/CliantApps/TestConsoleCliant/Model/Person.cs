@@ -13,7 +13,7 @@ namespace Model
         private string lastName;
         private City city; // יחס הכלה במקום המפתח הזר CityId
         private string phone;
-        private DateTime birthday = new DateTime(2000, 1, 1);
+        private DateTime birthday = new DateTime(1900, 1, 1);
         private State state;
 
         public string FirstName
