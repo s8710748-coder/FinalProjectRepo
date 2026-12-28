@@ -12,13 +12,11 @@ namespace Model
         private string username;
         private string password;
         private string email;
-        private int score;
         private bool isAdmin;
         private Role role;     // יחס הכלה במקום Role (FK)
         private Person person; // יחס הכלה במקום PersonId (FK)
         private bool isActive = true;
-        private DateTime joinDate;
-        private Rank currentRank;
+        
 
         public string Username
         {
@@ -38,11 +36,6 @@ namespace Model
             set => email = value; 
         }
 
-        public int Score 
-        { 
-            get => score; 
-            set => score = value; 
-        }
 
         public bool IsAdmin 
         { 
@@ -68,17 +61,6 @@ namespace Model
             set { isActive = value; }
         }
 
-        public DateTime JoinDate 
-        { 
-            get => joinDate; 
-            set => joinDate = value; 
-        }
-
-        public Rank CurrentRank 
-        { 
-            get => currentRank; 
-            set => currentRank = value; 
-        }
         public User() { }
     }
 }
